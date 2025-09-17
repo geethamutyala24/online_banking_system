@@ -1,0 +1,136 @@
+#content-area {
+    padding: 20px;
+    background-color: #fefefe;
+    font-family: 'Inter', sans-serif;
+}
+
+#content-area h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Table Layout */
+#content-area table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#content-area thead {
+    background-color: #f4f4f4;
+}
+
+#content-area th,
+#content-area td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+    font-size: 14px;
+}
+
+#content-area tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Action buttons */
+#content-area td a {
+    margin: 0 5px;
+    padding: 6px 12px;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+    font-size: 13px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+#content-area td a:first-child {
+    background-color: #007bff;
+}
+
+#content-area td a:first-child:hover {
+    background-color: #0056b3;
+}
+
+#content-area td a:last-child {
+    background-color: #dc3545;
+}
+
+#content-area td a:last-child:hover {
+    background-color: #c82333;
+}
+
+/* Tablet: 992px and below */
+@media (max-width: 992px) {
+    #content-area h2 {
+        font-size: 22px;
+    }
+
+    #content-area th,
+    #content-area td {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    #content-area td a {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+}
+
+/* Mobile: 768px and below */
+@media (max-width: 768px) {
+    #content-area table, 
+    #content-area thead, 
+    #content-area tbody, 
+    #content-area th, 
+    #content-area td, 
+    #content-area tr {
+        display: block;
+    }
+
+    #content-area thead {
+        display: none;
+    }
+
+    #content-area tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+        background: #fff;
+    }
+
+    #content-area td {
+        text-align: left;
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+        position: relative;
+        font-size: 13px;
+    }
+
+    #content-area td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        top: 10px;
+        font-weight: bold;
+        color: #888;
+        display: block;
+    }
+
+    #content-area td:last-child {
+        border-bottom: none;
+    }
+
+    #content-area td a {
+        display: inline-block;
+        width: 100%;
+        margin-top: 5px;
+        text-align: center;
+    }
+}

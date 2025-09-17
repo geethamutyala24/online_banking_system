@@ -1,0 +1,57 @@
+.staff_options {
+  width: 50%;
+  background-color: #c5d9e2;
+  margin: 0px auto;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  padding: 5%;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+}
+
+.staff_options input {
+  font-size: 16px;
+  width: 40%;
+  height: 12%;
+  padding: 3%;
+  margin: 3%;
+  transition-duration: 0.5s;
+  background-color: #004156;
+  color: white;
+}
+
+.staff_options input:hover {
+  cursor: pointer;
+  background-color: #002f3f;
+}
+
+
+@media screen and (max-width: 768px) {
+  .staff_options {
+    width: 80%;
+    padding: 6%;
+  }
+
+  .staff_options input {
+    width: 60%;
+    font-size: 15px;
+    padding: 4%;
+  }
+}
+
+
+@media screen and (max-width: 480px) {
+  .staff_options {
+    width: 90%;
+    padding: 8%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .staff_options input {
+    width: 80%;
+    font-size: 14px;
+    padding: 5%;
+    margin: 4% 0;
+  }
+}

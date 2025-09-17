@@ -1,0 +1,207 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+ 
+.hero {
+    background-image: url('/banking/assets/images/back.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+    text-align: center;
+}
+ 
+.hero h1 {
+    font-size: 36px;
+    color: #fff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+ 
+.hero p {
+    font-size: 18px;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+ 
+.services-section {
+    padding: 50px 0;
+    background-color: #f4f4f4;
+}
+ 
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+ 
+.services-image img {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+ 
+.services-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #333;
+}
+ 
+.services-content p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+}
+ 
+#contact {
+    padding: 60px 20px;
+    background-color: #e3f2fd;
+    text-align: center;
+}
+ 
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+ 
+.contact-info h2 {
+    font-size: 36px;
+    color: #0d47a1;
+    margin-bottom: 20px;
+}
+ 
+.contact-info p {
+    font-size: 18px;
+    color: #333;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+ 
+.contact-info a {
+    color: #0d47a1;
+    text-decoration: none;
+}
+ 
+.contact-info a:hover {
+    color: #1565c0;
+}
+ 
+.contact-map iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+    max-width: 600px;
+}
+ 
+ 
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 20px;
+    }
+ 
+    .hero h1 {
+        font-size: 28px;
+    }
+ 
+    .hero p {
+        font-size: 16px;
+    }
+ 
+    .services-grid {
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    }
+ 
+    .services-image img {
+        height: 250px; 
+    }
+ 
+    .services-content h2 {
+        font-size: 30px;
+    }
+ 
+    .services-content p {
+        font-size: 16px;
+    }
+ 
+    .contact-grid {
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    }
+ 
+    .contact-info h2 {
+        font-size: 30px;
+    }
+ 
+    .contact-info p {
+        font-size: 16px;
+    }
+}
+ 
+@media (max-width: 480px) {
+    .hero {
+        padding: 30px 15px;
+    }
+ 
+    .hero h1 {
+        font-size: 24px;
+    }
+ 
+    .hero p {
+        font-size: 14px;
+    }
+ 
+    .services-section {
+        padding: 30px 0;
+    }
+ 
+    .services-grid {
+        grid-template-columns: 1fr; 
+        gap: 15px;
+    }
+ 
+    .services-image img {
+        height: 200px; 
+    }
+ 
+    .services-content h2 {
+        font-size: 26px;
+    }
+ 
+    .services-content p {
+        font-size: 14px;
+    }
+ 
+    .contact-grid {
+        grid-template-columns: 1fr; 
+        gap: 15px;
+    }
+ 
+    .contact-info h2 {
+        font-size: 24px;
+    }
+ 
+    .contact-info p {
+        font-size: 14px;
+    }
+ 
+    .contact-map iframe {
+        height: 200px; 
+    }
+}

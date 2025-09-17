@@ -1,0 +1,156 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+ 
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+ 
+h2 {
+    text-align: center;
+    color: #333;
+}
+ 
+h3 {
+    color: #4CAF50;
+    margin-top: 30px;
+}
+ 
+.error {
+    background-color: #ffdddd;
+    padding: 10px;
+    border: 1px solid #ff0000;
+    color: #ff0000;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+ 
+/* Filter Form Styles */
+.filter-form {
+    margin-bottom: 30px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+ 
+.filter-form form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+ 
+.filter-form label {
+    font-size: 16px;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+ 
+.filter-form input[type="date"],
+.filter-form select {
+    padding: 10px;
+    font-size: 14px;
+    width: 200px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    margin-bottom: 10px;
+}
+ 
+.filter-form button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ 
+.filter-form button:hover {
+    background-color: #45a049;
+}
+ 
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+ 
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+ 
+th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+ 
+td {
+    background-color: #fff;
+}
+ 
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+ 
+tr:hover {
+    background-color: #f1f1f1;
+}
+ 
+/* Specific Account Table Styles */
+table h3 {
+    font-size: 18px;
+    color: #333;
+}
+ 
+table tbody tr td {
+    font-size: 14px;
+}
+ 
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+ 
+    .filter-form form {
+        flex-direction: column;
+        gap: 10px;
+    }
+ 
+    .filter-form label {
+        font-size: 14px;
+    }
+ 
+    .filter-form input[type="date"],
+    .filter-form select {
+        width: 100%;
+    }
+ 
+    .filter-form button {
+        width: 100%;
+    }
+ 
+    table th, table td {
+        font-size: 14px;
+    }
+ 
+    table {
+        font-size: 12px;
+    }
+}

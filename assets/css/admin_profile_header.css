@@ -1,0 +1,180 @@
+* {
+  font-family: verdana;
+  box-sizing: border-box;
+}
+
+.cust_profile_container {
+  min-height: 100vh;
+}
+
+.customer_details {
+  margin: 20px;
+  float: left;
+  width: 40%;
+}
+
+.customer_details img {
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  border-radius: 5px;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.5);
+  margin-left: 10%;
+  max-width: 100%;
+  height: auto;
+}
+
+.welcome {
+  background-color: #c5d9e2;
+  padding: 33px;
+  box-shadow: 0px 1px 3px black;
+  color: black;
+}
+
+.welcome label {
+  display: block;
+  padding: 12px 20px;
+  font-size: 18px;
+  letter-spacing: 1px;
+  word-spacing: 5px;
+}
+
+.welcome .lstlogin {
+  margin-left: 138px;
+}
+
+.cust_nav_btn {
+  margin-left: -50px;
+}
+
+.cust_nav_btn input {
+  float: left;
+  background-color: firebrick;
+  border: 0px;
+  padding: 8px;
+  margin: 5px;
+  color: white;
+}
+
+.cust_nav_btn input:hover {
+  cursor: pointer;
+}
+
+.warning {
+  background-color: firebrick;
+  color: wheat;
+}
+
+.customer_details label {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background-color: cyan;
+  padding: 10px;
+}
+
+.profile_nav {
+  background-color: #2c4e86;
+  height: auto;
+  width: 100%;
+  margin-top: 5px;
+}
+
+.profile_nav ul {
+  padding: 0;
+  margin: 0;
+}
+
+.profile_nav ul li {
+  float: left;
+  padding: 10px;
+  margin: 5px 8%;
+  list-style: none;
+  border-radius: 5px;
+  color: white;
+}
+
+.profile_nav ul li:hover {
+  color: #1ec3ba;
+}
+
+.profile_nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.balance_tab {
+  width: 30%;
+  background-color: #f0f8ff;
+  float: left;
+  margin: 3px 0 3px 40px;
+  border: 1px solid black;
+  color: black;
+  text-align: center;
+  font-size: 20px;
+  padding: 10px 20px;
+}
+
+
+@media (max-width: 992px) {
+  .customer_details {
+    width: 100%;
+    float: none;
+    text-align: center;
+  }
+
+  .welcome label,
+  .cust_nav_btn {
+    text-align: center;
+    display: block;
+    margin: 10px auto;
+  }
+
+  .balance_tab {
+    width: 45%;
+    float: none;
+    margin: 10px auto;
+  }
+
+  .profile_nav ul li {
+    float: none;
+    margin: 10px auto;
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .customer_details {
+    width: 100%;
+    margin: 10px auto;
+    float: none;
+    text-align: center;
+  }
+
+  .welcome {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .welcome label {
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+
+  .cust_nav_btn input {
+    float: none;
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+  }
+
+  .balance_tab {
+    width: 90%;
+    font-size: 16px;
+    float: none;
+    margin: 10px auto;
+  }
+
+  .profile_nav ul li {
+    float: none;
+    display: block;
+    margin: 5px auto;
+  }
+}

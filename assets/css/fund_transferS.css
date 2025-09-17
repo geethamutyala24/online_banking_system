@@ -1,0 +1,142 @@
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #4CAF50;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 14px;
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+select,
+input {
+    padding: 12px;
+    font-size: 14px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border 0.3s ease;
+}
+
+select:focus,
+input:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+button {
+    padding: 12px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+p {
+    font-size: 14px;
+    text-align: center;
+    font-weight: bold;
+}
+
+p[style*="color: green;"] {
+    color: #27ae60;
+}
+
+p[style*="color: red;"] {
+    color: #e74c3c;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 16px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    label,
+    select,
+    input,
+    button {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 95%;
+        padding: 14px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    select,
+    input {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    label {
+        font-size: 13px;
+    }
+
+    p {
+        font-size: 13px;
+    }
+}

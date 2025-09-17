@@ -1,0 +1,65 @@
+   body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .table-container {
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        /* Scroll container */
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Table styling */
+        .customer-table {
+            width: 100%;
+            min-width: 600px; /* force horizontal scroll if screen < 600px */
+            border-collapse: collapse;
+            margin: auto;
+        }
+
+        .customer-table th, .customer-table td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        .customer-table th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .customer-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .customer-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Responsive text sizing */
+        @media (max-width: 600px) {
+            h2 {
+                font-size: 20px;
+            }
+
+            .customer-table {
+                font-size: 12px;
+            }
+
+            .customer-table th, .customer-table td {
+                padding: 8px;
+            }
+        }
